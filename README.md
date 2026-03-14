@@ -8,9 +8,9 @@
 [![Build Status](https://img.shields.io/badge/build-passing-brightgreen.svg)](https://github.com/utachicodes/iotstream)
 [![Coverage](https://img.shields.io/badge/coverage-95%25-brightgreen.svg)](https://github.com/utachicodes/iotstream)
 
-A comprehensive implementation of a real-time IoT data platform that addresses the structural limitations of traditional MQTT-based pipelines. This project implements all six layers described in the research paper *"IoTStream: Design of a Real-Time IoT Data Platform Addressing the Structural Limitations of MQTT-Based Pipelines"* by Ndao & Bakingue, DAUST 2026.
+A comprehensive implementation of a real-time IoT data platform that addresses the structural limitations of traditional MQTT-based pipelines. This project implements all six layers described in the research paper *"IoTStream: Design of a Real-Time IoT Data Platform Addressing the Structural Limitations of MQTT-Based Pipelines"* by Ndao & Bakingue, DAUST.
 
-## 🏗️ Architecture
+## Architecture
 
 IoTStream consists of six integrated layers that provide a complete solution for real-time IoT data processing:
 
@@ -45,7 +45,7 @@ IoTStream consists of six integrated layers that provide a complete solution for
 - **Consumer**: Named consumers with independent offsets
 - Real-time consumption and historical replay capabilities
 
-## ✨ Key Features
+## Key Features
 
 - **Real-Time Processing**: Low-latency stream processing with configurable windows
 - **Scalable Architecture**: Partitioned log supporting high-throughput scenarios
@@ -55,7 +55,7 @@ IoTStream consists of six integrated layers that provide a complete solution for
 - **Rate Limiting**: Token bucket algorithm with explicit backpressure
 - **Schema Enforcement**: Type-safe message validation
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 
@@ -117,14 +117,14 @@ This will run a comprehensive demonstration showing:
 - Consumer polling and replay
 - Observability reporting
 
-## 📊 Performance Metrics
+## Performance Metrics
 
 - **Throughput**: Supports thousands of messages per second
 - **Latency**: Sub-millisecond processing for individual messages
 - **Scalability**: Horizontal scaling via partitioned log
 - **Memory Efficiency**: Optimized data structures using NumPy
 
-## 🔧 Configuration
+## Configuration
 
 ### Schema Registry
 
@@ -169,7 +169,7 @@ alert_engine.add_rule(AlertRule(
 ))
 ```
 
-## 📈 Monitoring
+## Monitoring
 
 The observability layer provides comprehensive metrics:
 
@@ -190,7 +190,7 @@ print(f"Ingestion counts: {counts}")
 obs.report("analytics")
 ```
 
-## 🧪 Testing
+## Testing
 
 Run the built-in demo to test all components:
 
@@ -206,12 +206,12 @@ The demo covers:
 - Consumer operations
 - Replay functionality
 
-## 📚 Research Background
+## Research Background
 
 This implementation is based on the research paper:
 > **"IoTStream: Design of a Real-Time IoT Data Platform Addressing the Structural Limitations of MQTT-Based Pipelines"**
 > 
-> Ndao & Bakingue, DAUST 2025
+> Ndao & Bakingue, DAUST
 
 The paper identifies key limitations in traditional MQTT architectures and proposes a six-layer architecture to address:
 - Lack of per-device ordering guarantees
@@ -219,7 +219,7 @@ The paper identifies key limitations in traditional MQTT architectures and propo
 - No built-in stream processing capabilities
 - Poor handling of backpressure and rate limiting
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request. For major changes, please open an issue first to discuss what you would like to change.
 
@@ -231,17 +231,17 @@ cd iotstream
 pip install -r requirements.txt
 ```
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - Based on research by Ndao & Bakingue at DAUST
 - Inspired by modern stream processing systems like Apache Kafka and Apache Flink
 - Built with NumPy for efficient numerical computations
 
-## 🔗 Links
+## Links
 
 - [Repository](https://github.com/utachicodes/iotstream)
 - [Issues](https://github.com/utachicodes/iotstream/issues)
